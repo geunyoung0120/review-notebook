@@ -1,7 +1,8 @@
 """Serve the local study review site with the Python standard library."""
 
 import argparse
-from datetime import date, datetime, timedelta
+from contextlib import contextmanager
+from datetime import date, datetime, timedelta, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import os
@@ -33,6 +34,31 @@ STATIC = {
     "/error": ("error.html", "text/html; charset=utf-8"),
 }
 JSON_TYPE = "application/json; charset=utf-8"
+# 공부일은 한국 시간 기준이다(Vercel 서버는 UTC로 돈다).
+KST = timezone(timedelta(hours=9), "KST")
+DATABASE_URL = os.environ.get("DATABASE_URL") or os.environ.get("POSTGRES_URL") or ""
+HOSTED = bool(DATABASE_URL)
+STORAGE_ERRORS = (OSError, ValueError, TypeError, KeyError)
+if HOSTED:
+    import psycopg
+    from psycopg.types.json import Jsonb
+    STORAGE_ERRORS += (psycopg.Error,)
+
+
+def now_kst():
+    return datetime.now(KST).replace(tzinfo=None)
+
+
+def check_progress(data):
+    if data is None:
+        return {"completions": [], "reviews": {}}
+    if not isinstance(data, dict):
+        raise ValueError("progress must be an object")
+    data.setdefault("completions", [])
+    data.setdefault("reviews", {})
+    if not isinstance(data["reviews"], dict) or not isinstance(data["completions"], list):
+        raise ValueError("invalid progress fields")
+    return data
 
 
 def web_url(value):
@@ -117,11 +143,16 @@ class Store:
 
     def catalog(self):
         warnings = []
-        try:
-            links = parse_links(ROOT.parent / "README.md")
-        except (OSError, UnicodeError):
+        # 로컬에서는 상위 폴더 README.md, 배포본에서는 저장소의 links.md를 읽는다.
+        for source in (ROOT.parent / "README.md", ROOT / "links.md"):
+            try:
+                links = parse_links(source)
+                break
+            except (OSError, UnicodeError):
+                continue
+        else:
             links = []
-            warnings.append("상위 폴더의 README.md에서 공부자료 링크를 읽지 못했어요.")
+            warnings.append("공부자료 링크 표(README.md 또는 links.md)를 읽지 못했어요.")
         notes = []
         for note_id, title in FOCUS_NOTES:
             link = next((link for link in links if link["title"] == title
@@ -147,14 +178,16 @@ class Store:
         try:
             data = json.loads(self.progress_path.read_text(encoding="utf-8"))
         except FileNotFoundError:
-            return {"completions": [], "reviews": {}}
-        if not isinstance(data, dict):
-            raise ValueError("progress must be an object")
-        data.setdefault("completions", [])
-        data.setdefault("reviews", {})
-        if not isinstance(data["reviews"], dict) or not isinstance(data["completions"], list):
-            raise ValueError("invalid progress fields")
-        return data
+            data = None
+        return check_progress(data)
+
+    @contextmanager
+    def mutate(self):
+        """기록을 읽어 넘기고, 블록이 예외 없이 끝나면 저장한다."""
+        with self.lock:
+            progress = self.read_progress()
+            yield progress
+            self.write_progress(progress)
 
     def write_progress(self, progress):
         folder = self.progress_path.parent
@@ -192,22 +225,17 @@ class Store:
     def set_completion(self, block_id, day, now, source=None):
         if source:
             self.get_block(block_id)
-        with self.lock:
-            progress = self.read_progress()
+        with self.mutate() as progress:
             completions = progress["completions"]
             matches = [entry for entry in completions if entry["id"] == block_id and entry["date"] == day]
             if source and not matches:
                 completions.append({"id": block_id, "date": day, "at": now.strftime("%H:%M"), "src": source})
             elif not source and matches:
                 progress["completions"] = [entry for entry in completions if entry not in matches]
-            else:
-                return completions
-            self.write_progress(progress)
             return progress["completions"]
 
     def save_review(self, day, now, answer=None):
-        with self.lock:
-            progress = self.read_progress()
+        with self.mutate() as progress:
             completed = {entry["id"] for entry in progress["completions"] if entry["date"] == day}
             if not completed or (answer and answer[0] not in completed):
                 raise RequestError("선택한 날짜의 블럭 완료 기록을 확인해 주세요.", 409)
@@ -219,8 +247,48 @@ class Store:
                 block_id, question, value = answer
                 review.setdefault("answers", {}).setdefault(block_id, {})[str(question)] = value
                 review["last_answered_on"] = now.date().isoformat()
-            self.write_progress(progress)
             return review
+
+
+class PgStore(Store):
+    """Neon(Postgres)에 기록 문서 하나(JSONB)를 두고 행 잠금으로 고친다."""
+
+    def __init__(self, data_dir, url):
+        super().__init__(data_dir)
+        self.url = url
+        self.ready = False
+
+    def connect(self):
+        conn = psycopg.connect(self.url, connect_timeout=10)
+        if not self.ready:
+            conn.execute("""CREATE TABLE IF NOT EXISTS review_progress (
+                id smallint PRIMARY KEY,
+                data jsonb NOT NULL,
+                updated_at timestamptz NOT NULL DEFAULT now())""")
+            conn.execute("INSERT INTO review_progress (id, data) VALUES (1, %s) ON CONFLICT (id) DO NOTHING",
+                         (Jsonb({"completions": [], "reviews": {}}),))
+            conn.commit()
+            self.ready = True
+        return conn
+
+    def read_progress(self):
+        with self.connect() as conn:
+            row = conn.execute("SELECT data FROM review_progress WHERE id = 1").fetchone()
+        return check_progress(row[0] if row else None)
+
+    @contextmanager
+    def mutate(self):
+        # with 블록이 정상 종료하면 커밋, 예외면 롤백한다.
+        with self.connect() as conn:
+            row = conn.execute("SELECT data FROM review_progress WHERE id = 1 FOR UPDATE").fetchone()
+            progress = check_progress(row[0] if row else None)
+            yield progress
+            conn.execute("UPDATE review_progress SET data = %s, updated_at = now() WHERE id = 1",
+                         (Jsonb(progress),))
+
+
+def make_store(data_dir=ROOT / "data"):
+    return PgStore(data_dir, DATABASE_URL) if HOSTED else Store(data_dir)
 
 
 def request_date(value, today):
@@ -236,6 +304,10 @@ def request_date(value, today):
 
 
 class Handler(BaseHTTPRequestHandler):
+    @property
+    def store(self):
+        return self.server.store
+
     def setup(self):
         super().setup()
         self.connection.settimeout(10)
@@ -278,7 +350,7 @@ class Handler(BaseHTTPRequestHandler):
             elif route.path == "/favicon.ico":
                 self.respond(204)
             elif route.path == "/api/state":
-                self.reply_json(200, self.server.store.state(date.today()))
+                self.reply_json(200, self.store.state(now_kst().date()))
             elif route.path == "/done" and self.command == "GET":
                 self.button_done(route.query)
             else:
@@ -288,7 +360,7 @@ class Handler(BaseHTTPRequestHandler):
                 self.static("/error", 404)
             else:
                 self.reply_json(error.status, {"error": str(error)})
-        except (OSError, ValueError, TypeError, KeyError) as error:
+        except STORAGE_ERRORS as error:
             self.storage_error(error)
 
     def button_done(self, query):
@@ -296,16 +368,24 @@ class Handler(BaseHTTPRequestHandler):
         if mode and mode != "navigate":
             raise RequestError("새 탭에서 블럭 완료 링크를 열어 주세요.", 403)
         block_id = parse_qs(query).get("b", [""])[0]
-        now = datetime.now()
-        self.server.store.set_completion(block_id, now.date().isoformat(), now, "button")
+        now = now_kst()
+        self.store.set_completion(block_id, now.date().isoformat(), now, "button")
         self.respond(302, headers={"Location": "/?" + urlencode({"done": block_id})})
 
+    def origin(self):
+        if HOSTED:
+            host = self.headers.get("X-Forwarded-Host") or self.headers.get("Host") or ""
+            return "https://" + host
+        return ORIGIN
+
     def check_host(self):
+        if HOSTED:
+            return
         if self.headers.get("Host") != ADDRESS:
             raise RequestError(f"{ORIGIN}에서 복습 사이트를 열어 주세요.", 403)
 
     def read_json(self):
-        if self.headers.get("Origin") not in (None, ORIGIN):
+        if self.headers.get("Origin") not in (None, self.origin()):
             raise RequestError("복습 사이트 화면에서 기록해 주세요.", 403)
         if self.headers.get_content_type() != "application/json":
             raise RequestError("JSON 요청이 필요해요.", 415)
@@ -327,9 +407,9 @@ class Handler(BaseHTTPRequestHandler):
             if route not in ("/api/done", "/api/undone", "/api/answer", "/api/review-finished"):
                 raise RequestError("페이지를 찾지 못했어요.", 404)
             payload = self.read_json()
-            now = datetime.now()
+            now = now_kst()
             day = request_date(payload.get("date", now.date().isoformat()), now.date())
-            store = self.server.store
+            store = self.store
             if route == "/api/review-finished":
                 result = {"review": store.save_review(day, now)}
             else:
@@ -350,14 +430,15 @@ class Handler(BaseHTTPRequestHandler):
             self.reply_json(200, result)
         except RequestError as error:
             self.reply_json(error.status, {"error": str(error)})
-        except (OSError, ValueError, TypeError, KeyError) as error:
+        except STORAGE_ERRORS as error:
             self.storage_error(error)
 
     def storage_error(self, error):
         if isinstance(error, (BrokenPipeError, ConnectionResetError)):
             return
-        print(f"Storage error: {type(error).__name__}", file=sys.stderr)
-        self.reply_json(500, {"error": "자료나 기록 파일을 읽고 쓰는 중 문제가 생겼어요. data/progress.json을 확인해 주세요."})
+        print(f"Storage error: {type(error).__name__}: {error}", file=sys.stderr)
+        where = "데이터베이스 연결" if HOSTED else "data/progress.json"
+        self.reply_json(500, {"error": f"자료나 기록을 읽고 쓰는 중 문제가 생겼어요. {where}을 확인해 주세요."})
 
 
 def main():
@@ -370,7 +451,7 @@ def main():
     ADDRESS = f"{HOST}:{PORT}"
     ORIGIN = f"http://{ADDRESS}"
     with ThreadingHTTPServer((HOST, PORT), Handler) as server:
-        server.store = Store(args.data_dir.resolve())
+        server.store = make_store(args.data_dir.resolve())
         print(f"복습 사이트 · {ORIGIN}", flush=True)
         try:
             server.serve_forever()

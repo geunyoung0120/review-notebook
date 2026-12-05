@@ -21,3 +21,10 @@
 ## 로그인할 때 자동 실행하기
 
 터미널에서 이 폴더로 이동한 뒤 `./자동실행_설치.sh`를 실행하면 macOS 로그인 시 복습 서버가 시작됩니다. 브라우저는 `start.command`나 사이트 주소로 열 수 있습니다. 해제하려면 `./자동실행_해제.sh`를 실행하세요. 실행 로그는 `~/Library/Logs/복습 공책/server.log`에 있습니다.
+
+## 웹 배포(Vercel + Neon)
+
+- GitHub `main` 브랜치에 푸시하면 Vercel이 자동으로 다시 배포합니다.
+- 배포본은 `api/index.py`(Vercel Python 함수)가 `server.py`의 화면과 API를 그대로 제공하고, 기록은 `data/progress.json` 대신 Neon Postgres의 `review_progress` 테이블(JSONB 한 행)에 저장합니다. 테이블은 첫 요청 때 자동으로 만들어집니다.
+- Vercel 환경 변수 `DATABASE_URL`(Neon 연동 시 자동 등록)이 있으면 DB 모드, 없으면 지금처럼 로컬 파일 모드로 동작합니다.
+- 날짜는 한국 시간(KST) 기준입니다. 배포본의 공부자료 화면은 저장소의 `links.md` 표를 읽습니다.
