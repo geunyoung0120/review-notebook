@@ -7,3 +7,5 @@ preview/
 복습 사이트.md
 __pycache__/
 .DS_Store
+# Vercel CLI 로컬 설정
+.vercel
