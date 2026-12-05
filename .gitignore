@@ -1,0 +1,9 @@
+# 개인 기록(체크·답)은 올리지 않는다
+data/progress.json
+data/*.tmp
+# 내부 작업 파일
+preview/
+작업지시/
+복습 사이트.md
+__pycache__/
+.DS_Store

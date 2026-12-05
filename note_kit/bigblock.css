@@ -1,0 +1,14 @@
+.bigq{border:1.5px solid var(--accent);border-radius:12px;background:var(--surface);padding:14px 18px;margin:16px 0 20px}
+.bigq-h{font-size:13px;font-weight:700;color:var(--accent);margin-bottom:4px}
+.bigq-t{font-size:18px;font-weight:700;line-height:1.45;margin:0}
+.bigq-s{font-size:13.5px;color:var(--muted);margin:8px 0 0}
+.bigend{margin-top:40px;padding-top:22px;border-top:2px solid var(--line)}
+.bigend h2{margin-top:0}
+.bigsum{padding-left:1.3em}.bigsum li{margin:6px 0}
+.bigrec{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;background:var(--surface);padding:12px 16px;margin:14px 0}
+.bigrec-h{font-size:13px;font-weight:700;color:var(--muted);margin:0 0 4px}
+.bigrec-t{font-weight:600;margin:0 0 8px}
+.bigrec textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink,inherit);resize:vertical}
+.bigrec details{margin-top:6px}.bigrec summary{cursor:pointer;color:var(--muted);font-size:14px}
+
+.bigend-note{margin:22px 0 8px;padding:14px 16px;border-radius:10px;background:var(--surface);border:1px dashed var(--line);font-size:14.5px;color:var(--muted)}
