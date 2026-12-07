@@ -8,7 +8,7 @@
    "note": "econ",
    "order": 0,
    "page": "k1test",
-   "first_page": "e0-1",
+   "first_page": "read-1",
    "title": "1. 경제학의 사고방식",
    "q": "자원이 한정된 상황에서 어떤 대안을 포기해야 하며, 가격과 보상 규칙은 사람의 선택을 어떻게 바꿀까?",
    "summary": [
@@ -36,7 +36,7 @@
      "a": "한 가격이 변하면 해당 축의 절편만 바뀐다. 예산만 변하면 두 절편이 같은 비율로 바뀌고 기울기가 같다. 실제 소비는 감당할 수 있는 조합에서 소비자가 무엇을 더 좋아하는지에 달려 있다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#e0-1",
+   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#read-1",
    "url_end": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#k1test"
   },
   {
@@ -44,7 +44,7 @@
    "note": "econ",
    "order": 1,
    "page": "k2test",
-   "first_page": "e0-2",
+   "first_page": "read-2",
    "title": "2. 시장과 가격",
    "q": "시장의 가격과 거래량은 어떻게 정해지고, 세금과 경쟁 조건이 달라질 때 누가 어떤 이득이나 부담을 얻을까?",
    "summary": [
@@ -72,7 +72,7 @@
      "a": "스미스의 질문에는 작업 전환 시간과 숙련도, 판로를 본다. 마르크스의 질문에는 생산수단의 소유자와 임금, 이윤, 재투자의 변화를 본다. 생산량 자체로는 성과가 누구에게 얼마나 돌아갔는지 알 수 없다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#e0-2",
+   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#read-2",
    "url_end": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#k2test"
   },
   {
@@ -80,7 +80,7 @@
    "note": "econ",
    "order": 2,
    "page": "k3test",
-   "first_page": "eco-b05",
+   "first_page": "read-3",
    "title": "3. 시장 실패, 정부와 노동",
    "q": "시장 가격이 사회에 바람직한 결과를 내지 못하는 때는 언제이고, 정부 개입과 노동시장의 임금은 그 결과를 어떻게 바꿀까?",
    "summary": [
@@ -109,7 +109,7 @@
      "a": "부자 한 사람의 소득만 늘면 평균과 5분위 배율은 오르지만 가운데 사람의 소득인 중위소득과 그 절반인 빈곤선, 빈곤율은 그대로다. 가장 가난한 사람이 빈곤선 위로 오르면 빈곤율과 5분위 배율이 내려가고 중위소득은 그대로다. 불평등은 위와 아래의 격차를, 빈곤은 바닥의 선 아래 사람 수를 묻기 때문에 같은 자료로도 다르게 움직인다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#eco-b05",
+   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#read-3",
    "url_end": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#k3test"
   },
   {
@@ -117,7 +117,7 @@
    "note": "econ",
    "order": 3,
    "page": "k4test",
-   "first_page": "eco-b07",
+   "first_page": "read-4",
    "title": "4. 국민경제 재기와 장기 성장",
    "q": "나라 경제의 크기와 일자리는 어떻게 재며, 1인당 생산을 오래 늘리는 힘은 무엇이고 그 이익은 누구에게 갈까?",
    "summary": [
@@ -145,7 +145,7 @@
      "a": "새 결합을 실현한 기업과 더 싸고 좋은 것을 얻는 소비자는 얻고, 밀려나는 기업과 그곳에서 일하던 사람은 매출과 일자리를 잃는다. 이 사람들이 새 일로 옮겨 가지 못하면 구조적 실업이 길어진다. 이익이 넓게 퍼지려면 기술이 사람을 대체만 하지 않고 새 과업을 만드는 방향이어야 하고, 다수가 진입하고 성과를 지킬 수 있는 포용적 제도와 노동자의 교섭력, 재교육·이동 지원이 필요하다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#eco-b07",
+   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#read-4",
    "url_end": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#k4test"
   },
   {
@@ -153,7 +153,7 @@
    "note": "econ",
    "order": 4,
    "page": "k5test",
-   "first_page": "eco-b08",
+   "first_page": "read-5",
    "title": "5. 경기변동과 재정·금융",
    "q": "경기가 나빠졌을 때 무엇이 흔들렸는지 어떻게 판단하고, 정부 지출과 금융시장은 그 충격을 어떻게 바꿀까?",
    "summary": [
@@ -180,7 +180,7 @@
      "a": "닫힌 경제의 장부에서 국민저축은 소비와 정부 구매 후 남은 소득이며 재고를 포함한 실물투자와 같다. 실질금리의 교점은 저축과 투자 계획이 맞는 지점을 설명한다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#eco-b08",
+   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#read-5",
    "url_end": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#k5test"
   },
   {
@@ -188,7 +188,7 @@
    "note": "econ",
    "order": 5,
    "page": "k6test",
-   "first_page": "e1-2",
+   "first_page": "read-6",
    "title": "6. 화폐·통화정책과 국제경제",
    "q": "한 나라 안에서 화폐의 구매력은 어떻게 달라지고, 국경을 넘는 거래에서는 어떤 가격과 흐름을 더 보아야 할까?",
    "summary": [
@@ -215,7 +215,7 @@
      "a": "달러 순수취자는 같은 달러를 더 많은 원화로 바꾸고 순지급자는 더 많은 원화를 써야 한다. 실질환율에는 두 나라의 상품이나 바구니 가격도 들어간다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#e1-2",
+   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#read-6",
    "url_end": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#k6test"
   },
   {

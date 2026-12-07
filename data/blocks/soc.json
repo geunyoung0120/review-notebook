@@ -8,7 +8,7 @@
    "note": "soc",
    "order": 0,
    "page": "k1test",
-   "first_page": "s0-1",
+   "first_page": "read-1",
    "title": "1. 사회학의 관점과 연구 방법",
    "q": "한 사람의 경험에서 시작해 사회적 패턴을 발견하고, 검토할 수 있는 설명으로 바꾸려면 무엇을 살펴야 할까?",
    "summary": [
@@ -36,7 +36,7 @@
      "a": "같은 응답을 여러 사람에게 받아 경험의 분포를 알고 싶을 때는 설문을, 경험의 뜻과 과정을 자세히 알고 싶을 때는 심층 면접을 고른다. 목적과 절차, 거절할 권리를 알려 자발적 동의를 받고, 개인이 드러날 수 있는 정보의 수집과 공개를 줄인다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#s0-1",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-1",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#k1test"
   },
   {
@@ -44,7 +44,7 @@
    "note": "soc",
    "order": 1,
    "page": "k2test",
-   "first_page": "s4-2",
+   "first_page": "read-2",
    "title": "2. 고전 사회학 이론과 문화",
    "q": "규칙과 역할, 공유된 의미는 사회생활을 어떻게 이어 주고 어떤 차이를 만들어 낼까?",
    "summary": [
@@ -72,7 +72,7 @@
      "a": "함께 중요하게 여기는 기준이 가치이고, 특정 상황에서 기대하는 행동이 규범이며, 공유된 의미를 전하는 표시가 상징이다. 다른 집단에서는 그 행동이나 표지가 어떤 역사와 관계 속에서 의미를 갖는지, 구성원이 모두 똑같이 해석하는지 조사한다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#s4-2",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-2",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#k2test"
   },
   {
@@ -80,7 +80,7 @@
    "note": "soc",
    "order": 2,
    "page": "k3test",
-   "first_page": "s1-1",
+   "first_page": "read-3",
    "title": "3. 사회화·집단·일탈",
    "q": "사람은 어떻게 사회의 규칙과 ‘나’를 배우고, 어떤 관계 속에서 행동하며, 규칙을 벗어난 행동은 어떻게 일탈이 될까?",
    "summary": [
@@ -104,7 +104,7 @@
      "a": "예시: 긴장 이론은 성공 목표와 정당한 수단의 간격이 왜 그 행동을 시작하게 했는지(혁신형 등), 차별접촉 이론은 방법과 정당화를 어느 무리에서 배웠는지, 낙인 이론은 누가 일탈자라는 이름을 붙였고 그것이 기회를 줄여 2차 일탈로 이어졌는지를 묻는다. 공식 통계는 신고·처리된 사건만 세므로 암수 범죄가 빠지고 단속이 몰린 곳이 더 많이 기록될 수 있어, 피해 조사 같은 다른 자료와 함께 본다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#s1-1",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-3",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#k3test"
   },
   {
@@ -112,7 +112,7 @@
    "note": "soc",
    "order": 3,
    "page": "k4test",
-   "first_page": "s3-2",
+   "first_page": "read-4",
    "title": "4. 계층과 불평등",
    "q": "사람들의 사회적 위치는 어떻게 층을 이루고 다음 세대로 이어지며, 그 불평등은 무엇으로 재고 어떻게 평가해야 할까?",
    "summary": [
@@ -136,7 +136,7 @@
      "a": "예시: 앞의 것은 응답자의 인식을, 뒤의 것은 특정 시점의 자산 분포를 잰다. 둘 다 사람의 위치가 실제로 바뀌었는지 보여 주지 않는다. 실제 이동은 부모와 자녀(세대 간) 또는 한 사람의 시점별 위치(세대 내)를 같은 기준으로 비교한 이동표나 추적 조사로 확인해야 하고, 출발 지점별 이동 확률을 비교해야 배경에 따른 격차가 줄었는지 알 수 있다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#s3-2",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-4",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#k4test"
   },
   {
@@ -144,7 +144,7 @@
    "note": "soc",
    "order": 4,
    "page": "k5test",
-   "first_page": "soc-b05",
+   "first_page": "read-5",
    "title": "5. 젠더·인종·이주와 세계화",
    "q": "사회가 만든 역할과 분류, 국경을 넘는 경제 연결은 누구의 기회와 부담을 어떻게 바꿀까?",
    "summary": [
@@ -168,7 +168,7 @@
      "a": "생산 기준은 발생 장소, 소비 기준은 최종 수요가 발생한 곳에 귀속한다. 탄소 감축 설비에 드는 비용이 가격으로 옮겨 간다면, 대체품을 구할 수 있는지와 가계 소득에서 그 비용이 차지하는 비율도 살핀다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#soc-b05",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-5",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#k5test"
   },
   {
@@ -176,7 +176,7 @@
    "note": "soc",
    "order": 5,
    "page": "k6test",
-   "first_page": "soc-b08",
+   "first_page": "read-6",
    "title": "6. 가족·교육·종교·건강과 인구",
    "q": "가족·학교·종교·의료와 거주 지역은 우리가 돌봄을 받고, 관계를 맺고, 필요한 기회를 얻는 방식에 어떻게 영향을 줄까?",
    "summary": [
@@ -204,7 +204,7 @@
      "a": "지역 인구는 자연증가와 순이동을 합한 만큼 바뀐다. 국가의 도시화는 같은 도시 분류로 전체 중 도시 거주 비중이 늘었는지 비교해야 한다. 피라미드는 각 연령대와 성별의 인구를 보여 주고, 교통 지도는 병원이나 학교 같은 서비스에 거주지별로 어떤 경로와 시간이 필요한지 살피는 데 쓰인다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#soc-b08",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-6",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#k6test"
   },
   {
@@ -212,7 +212,7 @@
    "note": "soc",
    "order": 6,
    "page": "k7test",
-   "first_page": "s1-2",
+   "first_page": "read-7",
    "title": "7. 국가·조직·복지와 노동",
    "q": "국가와 조직은 무엇을 근거로 사람들을 움직이고, 생활이 무너진 사람과 새로운 형태로 일하는 사람을 어떤 기준으로 지원할까?",
    "summary": [
@@ -240,7 +240,7 @@
      "a": "일할 시간을 고를 수 있다는 점은 자영업과 닮았지만, 앱이 배정·요금·평가를 정하므로 관리자의 지휘와 비슷한 통제가 계산 규칙 속에 있다. EU는 이런 통제가 있으면 고용 관계로 추정해 노동법 보호를 붙이고, 한국은 고용 지위와 별도로 고용보험·산재보험 적용을 넓히는 방식을 주로 택했다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#s1-2",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-7",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#k7test"
   },
   {
@@ -248,7 +248,7 @@
    "note": "soc",
    "order": 7,
    "page": "k8test",
-   "first_page": "s2-1",
+   "first_page": "read-8",
    "title": "8. 사회 변화: 기술·미디어·운동",
    "q": "사회는 왜 쉽게 바뀌지 않으며, 기술·미디어·사회운동은 각각 어떤 경로로 변화를 만들거나 가로막을까?",
    "summary": [
@@ -276,7 +276,7 @@
      "a": "기기 보급으로 접근(1단계)이 좁혀져도 역량(2단계)과 성과(3단계)의 격차가 남는다. 당사자 단체가 사례와 회원을 모으고(자원 동원), 선거나 법안 심사 같은 통로가 열릴 때(정치적 기회) 이를 모든 시민의 정보 접근권 문제로 설명하면(프레이밍), 접근성 기준을 정한 법과 교육 지원 같은 제도로 이어질 수 있다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#s2-1",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-8",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#k8test"
   },
   {

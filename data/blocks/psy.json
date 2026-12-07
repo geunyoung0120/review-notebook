@@ -8,7 +8,7 @@
    "note": "psy",
    "order": 0,
    "page": "k1test",
-   "first_page": "a3",
+   "first_page": "read-1",
    "title": "1. 심리학이란 무엇인가와 연구 방법",
    "q": "심리학은 눈에 보이지 않는 마음을 어떻게 과학으로 연구하게 되었고, 그 연구 결과가 '원인'을 말해 주는지는 무엇으로 가릴까?",
    "summary": [
@@ -32,7 +32,7 @@
      "a": "성적이 떨어져 스트레스를 피하려고 게임을 더 할 수 있고(방향 문제), 수면 부족이나 집안 사정 같은 제3변인이 둘 다에 영향을 줄 수 있으며, 표본이 작으면 우연일 수 있다. 인과를 보려면 참가자를 무선 할당으로 두 집단에 나눠 한 집단만 게임 시간을 바꾸고(독립변인), 다른 조건은 같게 둔 채 성적(종속변인)을 비교한다. 비교 집단에도 비슷한 활동을 주고, 채점자는 집단을 모르게 하면 기대의 영향도 줄인다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#a3",
+   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#read-1",
    "url_end": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#k1test"
   },
   {
@@ -40,7 +40,7 @@
    "note": "psy",
    "order": 1,
    "page": "k2test",
-   "first_page": "c3-1",
+   "first_page": "read-2",
    "title": "2. 뇌와 의식",
    "q": "생각과 행동은 뇌 속 세포의 신호에서 어떻게 생기고, 그중 무엇이 의식에 오르며 잠든 동안에는 무슨 일이 일어날까?",
    "summary": [
@@ -64,7 +64,7 @@
      "a": "의식적 주의가 필요한 두 과제(강의 이해와 메신저 대화)는 동시에 할 수 없어 번갈아 하게 되고, 바꿀 때마다 전환 비용이 든다. 주의가 메신저에 가 있는 동안에는 화면의 중요한 내용도 의식에 오르지 않는다(부주의 맹시). 또 잠을 줄이면 아침 쪽에 몰린 REM을 특히 많이 잃는데, 잠은 기억을 정리하는 데 도움을 준다는 실험 근거가 있다. 그래서 한 가지에 집중해 공부하고 충분히 자는 편이 낫다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#c3-1",
+   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#read-2",
    "url_end": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#k2test"
   },
   {
@@ -72,7 +72,7 @@
    "note": "psy",
    "order": 2,
    "page": "k3test",
-   "first_page": "c5-1",
+   "first_page": "read-3",
    "title": "3. 감각·지각과 학습",
    "q": "바깥 세계의 자극은 어떻게 마음속 경험이 되고, 경험은 어떻게 행동을 바꾸는가?",
    "summary": [
@@ -100,7 +100,7 @@
      "a": "고전적 조건형성은 자극과 자극(종소리-음식)이 이어져, 미리 알리는 자극이 반사 반응을 끌어낸다. 조작적 조건형성은 스스로 내보낸 행동과 그 결과(레버-먹이)가 이어져 행동의 빈도가 바뀐다. 공포는 장소(CS)가 나쁜 경험(US)과 짝지어지며 생기고(고전적), 그 장소를 피하면 불안이 줄어드는 것이 부적 강화가 되어 회피가 늘어난다(조작적). 피하는 동안 'CS 뒤에 나쁜 일이 없다'는 경험을 못 하므로 소거가 일어나지 않는다. 그래서 안전한 상태에서 조금씩 마주하는 노출을 쓴다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#c5-1",
+   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#read-3",
    "url_end": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#k3test"
   },
   {
@@ -108,7 +108,7 @@
    "note": "psy",
    "order": 3,
    "page": "k4test",
-   "first_page": "c7-1",
+   "first_page": "read-4",
    "title": "4. 기억과 사고",
    "q": "기억은 어떻게 저장되고 왜 사라지며, 우리의 빠른 판단은 왜 같은 방향으로 틀리는가?",
    "summary": [
@@ -132,7 +132,7 @@
      "a": "우연한 실수는 방향이 제각각이지만 편향은 늘 같은 방향으로 틀린다. 시스템 1이 쉽게 떠오르거나 쉽게 느껴지는 단서로 답을 내고, 시스템 2가 그 답을 검토하지 않고 넘어가기 때문이다. 확증 편향은 확인해 주는 사례에 끌리므로 '내가 틀렸다면 어떤 증거가 나올까'를 묻고 반증 사례를 찾는다. 기저율 무시는 닮음에 끌리므로 '원래 얼마나 흔한가'를 먼저 묻는다(2% 병이면 양성의 약 4분의 3이 가짜일 수 있다). 빠른 판단이 늘 틀린 것은 아니고 환경에 맞으면 유용하다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#c7-1",
+   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#read-4",
    "url_end": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#k4test"
   },
   {
@@ -140,7 +140,7 @@
    "note": "psy",
    "order": 4,
    "page": "k5test",
-   "first_page": "c9-1",
+   "first_page": "read-5",
    "title": "5. 동기와 정서",
    "q": "사람을 움직이는 힘(동기)과 몸·마음의 반응(정서·스트레스)은 어디서 오고, 서로 어떻게 이어질까?",
    "summary": [
@@ -168,7 +168,7 @@
      "a": "라자루스에 따르면 일차 평가에서 시험을 자신과 상관있는 위협으로 보고, 이차 평가에서 준비 시간·도움 같은 자원이 모자라다고 판단하면 스트레스가 되고, 자원이 충분하다고 보면 도전이 된다. 위협으로 평가하면 교감신경이 에피네프린을 내보내 몇 초 안에 심박이 오르고(SAM 축), 시상하부 CRH → 뇌하수체 ACTH → 부신 코르티솔로 이어지는 HPA 축이 몇 분 뒤 작동한다. 몇 주 이어지면 셀리에의 저항 단계로 버티다 소진으로 갈 수 있고, 만성 스트레스는 감기 발병 증가나 상처 치유 지연 같은 면역 저하와 관련된다. 그래서 문제 중심 대처(계획 세우기)와 정서 중심 대처, 사회적 지지가 중요하다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#c9-1",
+   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#read-5",
    "url_end": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#k5test"
   },
   {
@@ -176,7 +176,7 @@
    "note": "psy",
    "order": 5,
    "page": "k6test",
-   "first_page": "c10-1",
+   "first_page": "read-6",
    "title": "6. 발달과 성격",
    "q": "사람은 평생 어떻게 달라지고, 그럼에도 '그 사람다움'(성격)은 무엇으로 설명할 수 있을까?",
    "summary": [
@@ -205,7 +205,7 @@
      "a": "쌍둥이 연구에서 Big 5의 유전율은 약 40~50%지만, 이는 집단 개인차 중 그만큼이 유전적 차이로 설명된다는 통계이지 한 사람 성격의 절반이 유전이라는 뜻이 아니고, 환경이 바뀌면 값도 달라진다. 나머지의 큰 몫은 쌍둥이마다 다른 개별 경험이다. 순위 안정성은 나이 들수록 높아지지만(약 .31 → .74) 1이 아니어서 완전히 고정되지 않고, 집단 평균은 성인기에 성실성·친화성이 오르고 신경성이 내려가는 쪽으로 변한다. 또 한 번의 행동은 성격 점수로 약하게만 예측되고(상관 .30 안팎), 사람·행동·환경이 서로 영향을 주므로 행동은 상황에 따라서도 달라진다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#c10-1",
+   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#read-6",
    "url_end": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#k6test"
   },
   {
@@ -213,7 +213,7 @@
    "note": "psy",
    "order": 6,
    "page": "k7test",
-   "first_page": "c12-1",
+   "first_page": "read-7",
    "title": "7. 사회심리",
    "q": "다른 사람이 곁에 있거나 있다고 느낄 때 우리의 판단·태도·행동은 어떻게 달라지며, 왜 우리는 그 상황의 힘을 과소평가할까?",
    "summary": [
@@ -241,7 +241,7 @@
      "a": "연구가 어떤 장소와 표본에서 무엇을 쟀는지, 원인을 가리는 다른 요인(지시, 요구 특성, 모집 광고)이 섞이지 않았는지, 다른 곳에서 재현되었는지를 확인한다. 스탠퍼드 교도소 실험은 지시가 섞이고 재현되지 않았고, 호텔 수건 연구의 9.0%p 차이는 독일 호텔에서 재현되지 않았다. 그래서 결과는 가설로 두고 내 상황에서 조건을 나눠 비교해 본다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#c12-1",
+   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#read-7",
    "url_end": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#k7test"
   },
   {
@@ -249,7 +249,7 @@
    "note": "psy",
    "order": 7,
    "page": "k8test",
-   "first_page": "c13-1",
+   "first_page": "read-8",
    "title": "8. 심리 장애와 치료 · 마무리",
    "q": "어떤 마음의 상태를 ‘장애’라고 부르고 왜 생긴다고 보며, 생각과 행동을 바꾸는 치료는 그것을 어떻게 돕는가?",
    "summary": [
@@ -277,7 +277,7 @@
      "a": "둘 다 사건(상황)과 그 순간의 해석(자동적 사고)을 나눠, 감정과 행동이 사건이 아니라 해석에서 나온다는 것을 보이게 한다. 그래서 해석을 가설로 두고 확인할 방법을 찾는다. 다른 점은 네 칸 기록이 자기 이해를 위한 일상 도구라는 것이다. 인지 치료는 훈련받은 치료자와 구조화된 회기, 과제로 진행하는 치료이고, 기록만으로 장애를 진단하거나 치료를 대신할 수 없다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#c13-1",
+   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#read-8",
    "url_end": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#k8test"
   },
   {

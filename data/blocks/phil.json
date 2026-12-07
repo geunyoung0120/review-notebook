@@ -8,7 +8,7 @@
    "note": "phil",
    "order": 0,
    "page": "k1test",
-   "first_page": "a1",
+   "first_page": "read-1",
    "title": "2주 1. 고대 그리스: 철학의 시작",
    "q": "그리스 사람들은 세계를 신화 대신 무엇으로 설명하려 했고, 소크라테스는 앞선 철학자들과 소피스트에게서 무엇을 이어받고 무엇을 바꿨나요?",
    "summary": [
@@ -31,7 +31,7 @@
      "a": "소크라테스는 상대에게 덕의 정의를 묻고, 그 답이 상대도 받아들이는 다른 믿음과 부딪히는지 차례로 확인했습니다. 답을 얻지 못해도 안다고 착각하던 것 하나가 사라집니다. 소피스트가 돈을 받고 말하는 기술과 덕을 가르쳤다면, 소크라테스는 자신이 모른다는 것에서 출발해 함께 검토하는 일을 철학으로 삼았습니다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#a1",
+   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#read-1",
    "url_end": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#k1test"
   },
   {
@@ -39,7 +39,7 @@
    "note": "phil",
    "order": 1,
    "page": "k2test",
-   "first_page": "a6",
+   "first_page": "read-2",
    "title": "2주 2. 고전 시대: 플라톤·아리스토텔레스와 인도·중국",
    "q": "같은 시기 그리스와 인도, 중국의 철학자들은 좋은 삶과 자아, 좋은 공동체를 각각 어떻게 설명했나요?",
    "summary": [
@@ -63,7 +63,7 @@
      "a": "공자는 인이라는 안의 마음이 예라는 형식으로 드러나야 하고, 이름에 맞게 각자 역할을 해야 질서가 선다고 했습니다. 맹자는 측은지심 같은 네 가지 싹이 누구에게나 있다며 성선을, 순자는 사람은 이익과 욕망을 좇는다며 성악을 주장했습니다. 그러나 둘 다 배움과 수양으로 사람이 선해진다는 결론은 같았습니다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#a6",
+   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#read-2",
    "url_end": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#k2test"
   },
   {
@@ -71,7 +71,7 @@
    "note": "phil",
    "order": 2,
    "page": "k3test",
-   "first_page": "b1",
+   "first_page": "read-3",
    "title": "2주 3. 헬레니즘·중세: 신앙과 이성에서 과학혁명까지",
    "q": "그리스 철학 이후 철학은 어떻게 삶의 기술이 되었고, 신앙과 이성의 관계는 어떻게 정해졌으며, 과학혁명은 무엇을 앎의 근거로 바꿨나요?",
    "summary": [
@@ -95,7 +95,7 @@
      "a": "과학혁명은 아리스토텔레스와 교회의 권위에 기대던 자연 설명을 수학과 관찰·실험으로 다시 검토했습니다. 베이컨은 사람이라는 종의 착각, 개인의 편견, 낱말의 혼란, 잘못된 철학 체계라는 네 우상을 먼저 치우자고 했습니다. 그다음 관찰과 실험에서 단계적으로 일반 법칙으로 올라가는 새 귀납을 제안했습니다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#b1",
+   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#read-3",
    "url_end": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#k3test"
   },
   {
@@ -103,7 +103,7 @@
    "note": "phil",
    "order": 3,
    "page": "k4test",
-   "first_page": "d2",
+   "first_page": "read-4",
    "title": "2주 4. 근대: 앎의 토대와 사회계약",
    "q": "근대 철학자들은 확실한 앎의 출발점을 이성과 경험 중 어디에서 찾았고, 국가 권력의 정당성은 어떻게 설명했나요?",
    "summary": [
@@ -126,7 +126,7 @@
      "a": "흄은 한 사건 뒤에 다른 사건이 늘 따라오는 것은 볼 수 있어도, 둘 사이의 필연적 연결은 경험에서 보이지 않는다고 했습니다. 우리가 원인과 결과를 기대하는 것은 반복에서 생긴 습관이라는 것입니다. 그렇다면 과거의 관찰로 미래를 추론하는 귀납도 이성으로 정당화되지 않아, 자연과학의 확실성까지 흔들리게 됩니다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#d2",
+   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#read-4",
    "url_end": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#k4test"
   },
   {
@@ -134,7 +134,7 @@
    "note": "phil",
    "order": 4,
    "page": "k5test",
-   "first_page": "d8",
+   "first_page": "read-5",
    "title": "2주 5. 칸트와 19세기: 체계와 반란",
    "q": "칸트는 앎과 도덕의 토대를 어떻게 다시 세웠고, 19세기 철학자들은 칸트와 헤겔의 체계를 어떻게 이어받거나 뒤집었나요?",
    "summary": [
@@ -158,7 +158,7 @@
      "a": "쇼펜하우어는 세계의 바닥에 이성이 아니라 맹목적 의지가 있다고 했습니다. 키르케고르는 객관적 체계가 개인의 구체적 선택과 결단을 대신할 수 없다고 했습니다. 니체는 이성과 도덕이라는 가치 자체가 어떻게 생겨났는지 캐물었습니다. 세 사람 모두 이성이 세계를 다 설명한다는 생각을 거부했습니다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#d8",
+   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#read-5",
    "url_end": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#k5test"
   },
   {
@@ -166,7 +166,7 @@
    "note": "phil",
    "order": 5,
    "page": "k6test",
-   "first_page": "e3",
+   "first_page": "read-6",
    "title": "2주 6. 19~20세기: 결과·언어·실존·과학",
    "q": "19세기 말부터 20세기까지 철학은 옳음과 의미, 언어와 논리, 실존, 과학의 기준을 각각 어떻게 새로 물었나요?",
    "summary": [
@@ -189,7 +189,7 @@
      "a": "사람에게는 미리 정해진 설명서 같은 본질이 없고, 먼저 세상에 있으면서 선택하고 행동한 것들이 쌓여 어떤 사람이 됩니다. 사르트르는 처지는 고를 수 없어도 그 상황에 어떻게 응하느냐는 내 책임이라고 강조했습니다. 보부아르는 교육과 관습, 역사 같은 구체적 조건이 선택을 실제로 좁힌다는 점을 더 분석했습니다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#e3",
+   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#read-6",
    "url_end": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#k6test"
   },
   {
@@ -197,7 +197,7 @@
    "note": "phil",
    "order": 6,
    "page": "h-test",
-   "first_page": "f5",
+   "first_page": "read-7",
    "title": "2주 7. 현대 정의론과 내 생각의 자리",
    "q": "현대 정의론은 공정한 사회를 어떻게 설명했고, 철학자들의 반박을 내 생각에 대보면 풀 문제와 지킬 기준을 어떻게 고쳐 쓸 수 있나요?",
    "summary": [
@@ -225,7 +225,7 @@
      "a": "예시로 니체의 관점에서는 참여를 좋은 학생의 의무처럼 여기는 기준이 누구에게 유리하게 생겨났는지, 지금 학생의 성장을 돕는지 살핍니다. 칸트의 관점에서는 학생을 실적을 위한 도구로만 대하는지와, 모두가 그런 압박을 해도 괜찮다고 말할 수 있는지를 묻습니다. 관습의 기원과 지금 적용할 근거를 살핀 뒤, 자발적인 참여가 가능하도록 조건을 고칠 수 있습니다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#f5",
+   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#read-7",
    "url_end": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#h-test"
   },
   {
