@@ -56,7 +56,8 @@ def apply(html, note, note_title, url, blocks):
         # 1) 대단원 첫 쪽 맨 위: 핵심 질문
         top = (f'<div class="bigq" data-block="{bid}"><div class="bigq-h">대단원 핵심 질문 · {_e(group)}</div>'
                f'<p class="bigq-t">{_rich(b["q"])}</p>'
-               f'<p class="bigq-s">이 대단원을 다 읽은 뒤, 마지막 쪽의 <b>대단원 정리</b>에서 이 질문에 다시 답합니다.</p></div>')
+               f'<p class="bigq-s"><b>읽기 전에 먼저 혼자 고민해 보세요.</b> 지금 아는 만큼만 적으면 됩니다. 대단원을 다 읽은 뒤 마지막 쪽 <b>대단원 정리</b>에서 이 답과 비교합니다.</p>'
+               f'<textarea class="bigq-pre-in" data-k="{bid}:pre" rows="4" placeholder="먼저 내 생각 적기 (이 브라우저에 자동 저장)"></textarea></div>')
         m = re.search(r'<section class="page[^"]*" id="%s"[^>]*>' % re.escape(first), html)
         head_end = m.end()
         lead = re.compile(r'<p class="lead">.*?</p>', re.S).search(html, head_end)
@@ -71,7 +72,8 @@ def apply(html, note, note_title, url, blocks):
             for k, r in enumerate(b["recalls"]))
         summ = "".join(f"<li>{_rich(s)}</li>" for s in b["summary"])
         end = (f'<div class="bigend" data-block="{bid}"><h2>대단원 정리 · {_e(group)}</h2>'
-               f'<div class="bigq again"><div class="bigq-h">처음에 던진 대단원 핵심 질문</div><p class="bigq-t">{_rich(b["q"])}</p></div>'
+               f'<div class="bigq again"><div class="bigq-h">처음에 던진 대단원 핵심 질문</div><p class="bigq-t">{_rich(b["q"])}</p>'
+               f'<div class="bigq-pre"><span>처음에 쓴 내 답</span><p class="bigq-pre-out" data-k="{bid}:pre"></p></div></div>'
                f'<h3>흐름 한 번에 보기</h3><ol class="bigsum">{summ}</ol>'
                f'<h3>대단원 꺼내기 (책 덮고)</h3>{rec}'
                f'<p class="bigend-note">이 대단원을 마쳤으면 <b>복습 사이트</b>의 체크리스트에서 오늘 날짜로 <b>{_e(group)}</b> 블럭을 체크하세요. 다음 날 복습 문제지에 이 핵심 질문과 꺼내기 질문이 나옵니다.</p></div>')
@@ -83,6 +85,8 @@ def apply(html, note, note_title, url, blocks):
             "q": _plain(b["q"]), "summary": [_plain(s) for s in b["summary"]],
             "recalls": [{"q": _plain(r["q"]), "a": _plain(r["a"])} for r in b["recalls"]],
             "url_first": f"{url}#{first}", "url_end": f"{url}#{page}"})
+    # 소단원(쪽) 핵심 질문 상자는 '이 쪽에서 볼 것' 안내로 낮춘다. 먼저 혼자 고민할 질문은 대단원 첫머리 하나뿐.
+    html = re.sub(r'<div class="box kq">((?:(?!</div>).)*?)<b>핵심 질문</b>', r'<div class="box kq kq-sub">\1<b>이 쪽에서 볼 것</b>', html, flags=re.S)
     css = open(os.path.join(HERE, "bigblock.css"), encoding="utf-8").read()
     js = open(os.path.join(HERE, "bigblock.js"), encoding="utf-8").read()
     # 노트 HTML에 </head>가 없을 수 있어서 스타일과 스크립트를 함께 템플릿 본 스크립트(마지막) 바로 앞에 둔다.

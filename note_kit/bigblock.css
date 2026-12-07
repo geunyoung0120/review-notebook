@@ -12,3 +12,10 @@
 .bigrec details{margin-top:6px}.bigrec summary{cursor:pointer;color:var(--muted);font-size:14px}
 
 .bigend-note{margin:22px 0 8px;padding:14px 16px;border-radius:10px;background:var(--surface);border:1px dashed var(--line);font-size:14.5px;color:var(--muted)}
+.bigq textarea{width:100%;box-sizing:border-box;margin-top:10px;font:inherit;font-size:16px;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:inherit;resize:vertical}
+.bigq-pre{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--bg);border:1px dashed var(--line)}
+.bigq-pre span{display:block;font-size:12.5px;font-weight:700;color:var(--muted);margin-bottom:4px}
+.bigq-pre p{margin:0;white-space:pre-wrap;font-size:15px}
+.bigq-pre p:empty::before{content:"(대단원 첫 쪽에서 먼저 적은 답이 없어요)";color:var(--muted)}
+.box.kq.kq-sub{border-left-width:3px;padding-top:8px;padding-bottom:8px;background:transparent}
+.box.kq.kq-sub p{font-size:1em!important;font-weight:500!important}
