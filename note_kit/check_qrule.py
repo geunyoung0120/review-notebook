@@ -49,6 +49,7 @@ def main():
         else:
             if len(rec) != 1: bad.append(f"{pid}: 꺼내기 {len(rec)}개(1개여야 함)")
             elif qs[-1] is not rec[0]: bad.append(f"{pid}: 꺼내기가 쪽의 마지막 문제가 아님")
+            elif rec[0]["mc"]: bad.append(f"{pid}: 꺼내기가 객관식임(주관식이어야 함)")
         for q in other:
             if not (q["mc"] and q["ans"] and 3 <= q["choices"] <= 5):
                 bad.append(f"{pid}: 객관식 아님/형식 오류 · {q['qh']} (mc={q['mc']}, 정답={q['ans']}, 보기={q['choices']})")
