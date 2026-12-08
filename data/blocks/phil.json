@@ -233,7 +233,7 @@
    "note": "phil",
    "order": 7,
    "page": "atest",
-   "first_page": "a5",
+   "first_page": "read-a",
    "title": "심화 A. 고대·중세 더 읽기",
    "q": "철학은 어디서 시작하며, 고대 후기와 중세의 철학자들은 앎의 확실성과 실재를 어떻게 따졌나요?",
    "summary": [
@@ -257,7 +257,7 @@
      "a": "논쟁은 '사람'이나 '빨강' 같은 보편자가 개별 사물과 별도로 실재하는지를 두고 갈렸습니다. 실재론은 보편자도 실재한다고, 유명론은 개별자만 있고 보편자는 이름이나 개념일 뿐이라고 보았습니다. 오컴은 유명론에 서서, 설명에 필요 없는 존재를 늘리지 말라는 원칙으로 별도의 보편적 실재를 세울 이유가 없다고 했습니다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#a5",
+   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#read-a",
    "url_end": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#atest"
   },
   {
@@ -265,7 +265,7 @@
    "note": "phil",
    "order": 8,
    "page": "ctest",
-   "first_page": "c3",
+   "first_page": "read-b",
    "title": "심화 B. 동아시아 더 읽기",
    "q": "유가 밖의 중국 사상과 불교의 중국화, 성리학과 조선의 논쟁은 좋은 삶과 질서를 어떻게 다르게 설명했고, '철학'이라는 이름은 언제 붙었나요?",
    "summary": [
@@ -289,7 +289,7 @@
      "a": "철학이라는 낱말은 니시 아마네가 서양의 philosophy를 옮기며 만든 번역어입니다. 그래서 이름만 보면 그 이전 동아시아에는 철학이 없었다고 말할 수도 있습니다. 그러나 근본 문제에 답을 내고 그 근거를 따져 다툰 활동을 기준으로 삼으면, 유가·도가·불교·성리학의 논쟁도 철학이라 부를 수 있습니다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#c3",
+   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#read-b",
    "url_end": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#ctest"
   },
   {
@@ -297,7 +297,7 @@
    "note": "phil",
    "order": 9,
    "page": "dtest",
-   "first_page": "d3",
+   "first_page": "read-c",
    "title": "심화 C. 근대·19세기 더 읽기",
    "q": "근대에 학문이 갈라진 뒤 철학에는 무엇이 남았고, 밀은 개인의 자유와 개성을 왜 지켜야 한다고 보았나요?",
    "summary": [
@@ -326,7 +326,7 @@
      "a": "위해 원칙에 따르면 남에게 해를 주지 않는 선택에 사회가 강제로 간섭할 이유는 없습니다. 그런데 밀은 법이 아니라 관습과 여론, 조롱과 배제도 사람을 다수의 틀에 맞추게 하는 강한 압력이 된다고 보았습니다. 그래서 자유를 지키려면 법의 한계뿐 아니라 사회적 압력도 살펴야 합니다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#d3",
+   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#read-c",
    "url_end": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#dtest"
   },
   {
@@ -334,7 +334,7 @@
    "note": "phil",
    "order": 10,
    "page": "ftest",
-   "first_page": "f2",
+   "first_page": "read-d",
    "title": "심화 D. 20세기 더 읽기",
    "q": "20세기 철학자들은 철학이 할 일을 어떻게 다시 정했고, 틀릴 수 있는 사회와 실제 자유, 이성과 권력을 어떻게 물었나요?",
    "summary": [
@@ -357,7 +357,7 @@
      "a": "러셀은 철학이 확실한 답을 주지 못해도, 질문을 통해 당연하게 여기던 생각에서 벗어나 가능성을 넓혀 준다는 데 가치가 있다고 보았습니다. 비트겐슈타인은 철학을 학설을 쌓는 이론이 아니라 생각과 말을 명료하게 하는 활동으로 보았습니다. 두 사람 모두 철학을 답의 목록보다 묻고 밝히는 일로 이해했습니다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#f2",
+   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#read-d",
    "url_end": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#ftest"
   },
   {
@@ -365,7 +365,7 @@
    "note": "phil",
    "order": 11,
    "page": "gtest",
-   "first_page": "f7",
+   "first_page": "read-e",
    "title": "심화 E. 열린 문제와 직접 읽기",
    "q": "현대 철학의 열린 문제를 살핀 뒤, 원전의 위치를 찾아 한 문장의 논증을 내 손으로 확인하고 평가하려면 어떻게 하나요?",
    "summary": [
@@ -390,7 +390,7 @@
      "a": "스테파누스 번호는 번역본이 달라도 같은 대목을 찾아 전제와 결론을 확인하게 해 줍니다. 죽음이 두 경우 중 하나이며 둘 다 좋다는 전제를 받아들이면 결론이 따라옵니다. 그래도 두 경우가 모든 가능성을 담는지, 감각이 없는 상태에 이득이 있다고 할 수 있는지는 따로 검토해야 합니다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#f7",
+   "url_first": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#read-e",
    "url_end": "https://claude.ai/artifact/7nXMED6A5Nn3Ahezj3pW36#gtest"
   }
  ]

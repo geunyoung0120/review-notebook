@@ -285,7 +285,7 @@
    "note": "psy",
    "order": 8,
    "page": "p1-test",
-   "first_page": "p1-3",
+   "first_page": "read-a",
    "title": "심화 A. 사람을 움직이기",
    "q": "사람이 함께 움직이게 하려는 리더의 행동과 설득은 어떤 조건에서 상대의 선택권을 지키며, 무엇으로 그 효과를 확인할까?",
    "summary": [
@@ -308,7 +308,7 @@
      "a": "특성 관점은 외향성처럼 리더에게 공통된 개인 특성을 찾았고, 외향성은 리더로 뽑히는 일과 효과성 모두와 관련이 있었지만 집단 수준의 상관이다. 행동 관점은 과업 구조화와 관계 배려처럼 배울 수 있는 행동을, 상황 관점은 팀과 과제에 따라 맞는 방식이 달라진다는 점을 본다. 그래서 눈에 띄는 특성보다 실제 행동과 재작업 수, 팀원의 독립 의견 같은 관찰 가능한 결과로 확인한다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#p1-3",
+   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#read-a",
    "url_end": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#p1-test"
   },
   {
@@ -316,7 +316,7 @@
    "note": "psy",
    "order": 9,
    "page": "p2-test",
-   "first_page": "p2-1",
+   "first_page": "read-b",
    "title": "심화 B. 행동의 원리",
    "q": "사람이 자기 판단과 다른 선택을 하게 만드는 힘은 무엇이며, 겉으로 같은 행동에서 그 이유를 어떻게 가려낼까?",
    "summary": [
@@ -340,7 +340,7 @@
      "a": "예시: 애쉬의 약 37%는 비판 시행의 응답 중 다수 오답의 비율이고, 약 75%는 한 번이라도 따른 사람의 비율이라 분모가 다르다. 밀그램의 65%는 40명 중 450V까지 간 사람의 비율이며 변형 실험의 숫자는 조건마다 약 40명이라 흔들릴 수 있다. λ≈2.25는 소수 참가자의 선택 과제에서 추정한 중앙값이라 모든 사람이 손실을 정확히 두 배로 느낀다는 뜻이 아니다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#p2-1",
+   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#read-b",
    "url_end": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#p2-test"
   },
   {
@@ -348,7 +348,7 @@
    "note": "psy",
    "order": 10,
    "page": "p3-test",
-   "first_page": "p3-1",
+   "first_page": "read-c",
    "title": "심화 C. 나를 알기",
    "q": "내 안에서 오가는 생각·감정·이해를 사실과 해석으로 나눠 보고, 어느 지점에서 개입하고 확인할 수 있을까?",
    "summary": [
@@ -371,7 +371,7 @@
      "a": "한 번의 기록에서 강도가 내려가도 재평가 때문인지, 시간이 지나서인지, 다른 사건 때문인지 가릴 수 없다. 유난히 강했던 날 뒤에는 저절로 덜 극단적인 값이 나올 수 있다는 평균으로의 회귀도 있다. 그래서 비슷한 장면을 여러 번 기록해 반복되는 차이를 보고, 결론이 아니라 다음에 시험할 가설로 둔다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#p3-1",
+   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#read-c",
    "url_end": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#p3-test"
   },
   {
@@ -379,7 +379,7 @@
    "note": "psy",
    "order": 11,
    "page": "p4-test",
-   "first_page": "p4-1",
+   "first_page": "read-d",
    "title": "심화 D. 사람의 특징",
    "q": "한 사람의 행동을 성격·흥미·능력·기질·환경 중 무엇으로 설명할지, 어떤 증거로 가려낼 수 있을까?",
    "summary": [
@@ -403,7 +403,7 @@
      "a": "둘 다 사람의 특성을 고치려 하기보다 사람과 환경이 맞는 정도를 보고 환경 쪽을 조정한다. 낯선 활동에 관찰 시간이 필요한 학생에게 수업 초반에 시범을 볼 시간을 주고 참여가 달라지는지 보는 것이 적합성의 예다. 기초만 배운 학생에게 큰 과제 전체 대신 한 흐름만 맡기고 기술이 자라면 도전을 높이는 것이 도전-기술 균형의 예다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#p4-1",
+   "url_first": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#read-d",
    "url_end": "https://claude.ai/artifact/RzjxfbZbkmVpyZMHH91BBQ#p4-test"
   }
  ]

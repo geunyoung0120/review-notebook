@@ -284,7 +284,7 @@
    "note": "soc",
    "order": 8,
    "page": "dAtest",
-   "first_page": "s4-5",
+   "first_page": "read-a",
    "title": "심화 A. 사회학 이론 더 보기",
    "q": "감시·공개 토론·반복되는 실천이라는 세 경로로 규칙이 유지되고 바뀌는 과정을 어떻게 설명하고, 장면마다 어느 사상가의 질문을 골라 쓸까?",
    "summary": [
@@ -308,7 +308,7 @@
      "a": "먼저 장면에서 무엇을 확인하고 싶은지 질문을 정하고, 그 질문을 다루는 사상가를 고른 뒤, 그 설명을 확인할 자료를 정한다. 예를 들어 장학금 제도에서 '누가 이익과 불이익을 보나'는 마르크스·부르디외로 지원자 배경별 결과를, '어떤 행동이 기록되어 기준 밖으로 분류되나'는 푸코로 평가 항목과 탈락 사유 기록을 본다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#s4-5",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-a",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#dAtest"
   },
   {
@@ -316,7 +316,7 @@
    "note": "soc",
    "order": 9,
    "page": "sx-test",
-   "first_page": "sx-1",
+   "first_page": "read-b",
    "title": "심화 B. 수능 사례로 종합하기",
    "q": "처음 보는 사회 이슈에서 사실을 가려낸 뒤, 필수 대단원의 개념으로 문제 위치·바꿀 규칙·변화 과정까지 어떻게 이어서 설명할까?",
    "summary": [
@@ -344,7 +344,7 @@
      "a": "예시: 생각2를 수정하겠다. AI 같은 기술은 평가를 바꾸라는 압력을 만들지만, 기술의 사회적 구성과 디지털 격차의 세 단계로 보면 누구에게 기회가 생길지는 사용 규칙과 다루는 역량, 그 이용을 인정하는 제도에 달려 있다. 학교가 공통 도구와 교육을 보장하고 평가가 실제로 여러 능력을 알아본다면 생각2를 더 강하게 지지할 수 있다. 반대로 감시 기술이 행동을 점수화해 평가의 벽을 높일 수 있다는 푸코식 반론도 있다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#sx-1",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-b",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#sx-test"
   },
   {
@@ -352,7 +352,7 @@
    "note": "soc",
    "order": 10,
    "page": "u0test",
-   "first_page": "u0-1",
+   "first_page": "read-c",
    "title": "심화 C. 사회사상 0: 기본 개념: 시장과 정부",
    "q": "가격과 제도는 사람들의 선택을 어떻게 바꾸며, 한국에서 정부가 개입할 범위는 무엇으로 판단할까?",
    "summary": [
@@ -376,7 +376,7 @@
      "a": "예를 들어 판매자가 아는 결함을 표시하게 하면 구매자가 상태를 몰라 선택하기 어려웠던 정보의 벽이 낮아질 수 있다. 예산이 부족한 구매자에게는 차량 가격이라는 비용의 벽이 남는다. 반대 관점에서는 검사와 표시 비용이 너무 커지면 오히려 거래가 줄 수 있다고 본다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u0-1",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-c",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u0test"
   },
   {
@@ -384,7 +384,7 @@
    "note": "soc",
    "order": 11,
    "page": "u1test",
-   "first_page": "u1-1",
+   "first_page": "read-d",
    "title": "심화 D. 사회사상 1: 자유주의 · 미국",
    "q": "자유주의는 개인의 권리를 지키기 위해 미국과 한국에서 권력을 어떻게 묶었고, 실제 권리는 어떻게 넓어졌을까?",
    "summary": [
@@ -408,7 +408,7 @@
      "a": "예를 들어 롤스의 관점에서는 가난 때문에 교육 기회를 잃는 사람이 세금을 통한 지원으로 실제 선택지를 얻는지 살핀다. 가장 불리한 사람에게도 이익이 되는지가 차등 원칙에 따른 기준이다. 노직의 관점에서는 그 목적이 좋아도 정당하게 얻은 재산을 재분배하는 것은 개인의 권리를 침해한다고 본다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u1-1",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-d",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u1test"
   },
   {
@@ -416,7 +416,7 @@
    "note": "soc",
    "order": 12,
    "page": "u2test",
-   "first_page": "u2-1",
+   "first_page": "read-e",
    "title": "심화 E. 사회사상 2: 보수주의 · 영국",
    "q": "보수주의는 제도를 어떤 속도로 바꾸려 했고, 영국과 한국의 역사는 무엇을 지키려 하는지에 어떤 차이를 만들었을까?",
    "summary": [
@@ -440,7 +440,7 @@
      "a": "예를 들어 추천받지 못하면 지원조차 할 수 없다면 개편을 미룰 때마다 신입생이 기회를 잃는다. 반대 관점에서는 기존 운영에 쌓인 장비 관리 경험까지 사라질 수 있다고 우려한다. 지원 절차만 공개 방식으로 바꿔 보고 기존 장비 관리 방식은 활용하면, 기회가 넓어졌는지 살피면서 예상 밖의 문제에 대응할 수 있다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u2-1",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-e",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u2test"
   },
   {
@@ -448,7 +448,7 @@
    "note": "soc",
    "order": 13,
    "page": "u3test",
-   "first_page": "u3-1",
+   "first_page": "read-f",
    "title": "심화 F. 사회사상 3: 사회주의·공산주의 · 소련",
    "q": "산업자본주의의 불평등을 풀려는 사회주의의 구상은 소련과 한반도의 계획에서 어떤 성과와 한계를 드러냈을까?",
    "summary": [
@@ -472,7 +472,7 @@
      "a": "예를 들어 노동자가 생산수단을 가진 사람의 결정에만 따르는 구조에서는 현장 경험을 의사결정에 반영하기 어렵다. 민주적 사회주의 관점은 노동자가 직접 통제할 통로를 만드는 데 주목한다. 반대 관점에서는 국가가 소유와 결정을 독점하면 현장 정보가 묻힐 수 있고, 공장이 실패해도 구제받으면 혁신할 유인도 약해진다고 지적한다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u3-1",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-f",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u3test"
   },
   {
@@ -480,7 +480,7 @@
    "note": "soc",
    "order": 14,
    "page": "u4test",
-   "first_page": "u4-1",
+   "first_page": "read-g",
    "title": "심화 G. 사회사상 4: 공산주의의 변형 · 중국·베트남",
    "q": "중국과 베트남은 어떤 제도로 시장을 키웠고, 한국과 비교하면 성장과 정치 변화의 관계를 어떻게 읽을 수 있을까?",
    "summary": [
@@ -504,7 +504,7 @@
      "a": "예를 들어 경제특구는 규제 완화와 외국 투자로 새로운 생산·거래의 기회가 생길 수 있음을 보여 준다. 기술과 교류가 선택지를 넓힌다는 기대는 이런 경제 활동에 적용할 수 있다. 반대 관점에서는 경제 활동의 선택지와 정치적 결정권을 따로 봐야 하며, 중국에서 시장 확대가 정당 간 경쟁으로 이어지지 않았다는 점을 든다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u4-1",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-g",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u4test"
   },
   {
@@ -512,7 +512,7 @@
    "note": "soc",
    "order": 15,
    "page": "u5test",
-   "first_page": "u5-1",
+   "first_page": "read-h",
    "title": "심화 H. 사회사상 5: 사회민주주의 · 스웨덴·덴마크",
    "q": "사회민주주의는 시장을 유지하며 실직과 전직의 위험을 어떻게 나눴고, 한국에 적용할 때 무엇을 따져야 할까?",
    "summary": [
@@ -536,7 +536,7 @@
      "a": "예를 들어 실업급여로 훈련 중 생활비를 보탠다면 비용의 벽을 낮출 수 있고, 직업훈련과 취업 알선으로 기회의 벽도 낮출 수 있다. 두 지원이 함께 있으면 실직자가 다음 일자리를 준비할 여지가 커진다. 반대 관점에서는 필요한 세금이 일과 투자 유인을 약하게 만들 수 있으므로 지원 범위와 재원을 함께 검토해야 한다고 본다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u5-1",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-h",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u5test"
   },
   {
@@ -544,7 +544,7 @@
    "note": "soc",
    "order": 16,
    "page": "u6test",
-   "first_page": "u6-1",
+   "first_page": "read-i",
    "title": "심화 I. 사회사상 6: 사회적 시장경제 · 독일",
    "q": "독일은 시장 경쟁을 지키는 규칙에 노동자의 참여를 어떻게 결합했고, 한국에는 어떤 적용 조건이 있을까?",
    "summary": [
@@ -568,7 +568,7 @@
      "a": "예를 들어 사업장 경영협의회가 근무 시간이나 작업 방식의 변경안을 검토하면 현장 경험이 결정에 반영될 수 있다. 공동결정에 참여하는 노동자 대표는 고용 안정과 장기 투자를 의제로 올릴 수 있다. 반대 관점에서는 합의를 거치느라 위기 때 의사결정이 느려지거나, 참여가 보장된 대기업 직원에게만 혜택이 집중될 수 있다고 본다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u6-1",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-i",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u6test"
   },
   {
@@ -576,7 +576,7 @@
    "note": "soc",
    "order": 17,
    "page": "u7test",
-   "first_page": "u7-1",
+   "first_page": "read-j",
    "title": "심화 J. 사회사상 7: 신자유주의 · 영국·미국",
    "q": "경제 위기는 영국·미국과 한국에 어떤 시장 중심 개혁을 불렀고, 그 성과와 비용은 왜 다르게 평가될까?",
    "summary": [
@@ -600,7 +600,7 @@
      "a": "예를 들어 정규직과 비정규직 사이의 격차가 굳어지면 능력이 비슷해도 첫 일자리의 고용 형태에 따라 안정성과 기회가 달라질 수 있다. 고용보험 확대는 실직했을 때 생계 부담을 줄이는 데 도움이 된다. 반대 관점에서는 기업이 인력을 유연하게 조정할 수 있어야 구조조정과 새 채용에 나설 여력이 생긴다고 볼 수 있다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u7-1",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-j",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u7test"
   },
   {
@@ -608,7 +608,7 @@
    "note": "soc",
    "order": 18,
    "page": "u8test",
-   "first_page": "u8-1",
+   "first_page": "read-k",
    "title": "심화 K. 사회사상 8: 최신 쟁점 · 여러 나라",
    "q": "포퓰리즘·자산 격차·기후·플랫폼 노동에서 이익과 위험은 어떻게 나뉘고, 한국의 어떤 갈등 축에 놓일까?",
    "summary": [
@@ -632,7 +632,7 @@
      "a": "예를 들어 앱을 통해 일감을 찾고 접속 시간을 고를 수 있다면 정보와 기회의 벽이 낮아진다. 앱의 배정과 평점 기준이 불투명하면 평가의 벽이 생기고, 사고 부담까지 개인에게 쏠릴 수 있다. 사회보험이나 교섭권으로 위험을 나눌 수 있지만, 시장 자유를 중시하는 입장에서는 비용이 올라 일거리가 줄 수 있다고 본다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u8-1",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-k",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#u8test"
   },
   {
@@ -640,7 +640,7 @@
    "note": "soc",
    "order": 19,
    "page": "uatest",
-   "first_page": "ua-1",
+   "first_page": "read-l",
    "title": "심화 L. 사회사상 부록: 사회사상 비교표 · 연표 · 종합",
    "q": "서로 다른 위기에서 등장한 사상들을 경제 운영과 정치권력의 두 축에 놓으면, 같은 정책을 왜 다르게 평가할까?",
    "summary": [
@@ -663,7 +663,7 @@
      "a": "예를 들어 사회민주주의는 사고나 실직 때 소득이 끊겨 전직하기 어렵다면 사회보험으로 비용의 벽을 낮추려 한다. 신자유주의 관점은 플랫폼이 원하는 시간에 일할 기회를 열었다는 점을 중시한다. 이 관점에서는 고용 규제로 비용이 오르면 플랫폼 일감이 줄어 기회의 벽이 높아질 수 있다고 본다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#ua-1",
+   "url_first": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#read-l",
    "url_end": "https://claude.ai/artifact/SB26ASkTRV7UGsk6zU8LGv#uatest"
   }
  ]

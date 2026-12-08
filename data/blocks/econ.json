@@ -223,7 +223,7 @@
    "note": "econ",
    "order": 6,
    "page": "dAtest",
-   "first_page": "e0-4",
+   "first_page": "read-a",
    "title": "심화 A. 경제 뉴스 읽기",
    "q": "경제 뉴스 한 건을 읽을 때, 확인된 사실과 설명을 어떻게 나누고 내 판단의 편향은 어떻게 걸러 낼까?",
    "summary": [
@@ -247,7 +247,7 @@
      "a": "내가 믿는 이유와 함께 그 믿음을 바꿀 수치와 출처(예: 갱신률 하락, 마진 악화)를 미리 적는다. 편향은 알아도 판단하는 순간에는 잘 보이지 않으므로, 미리 정한 기준으로 나중에 같은 자료를 확인해야 확증 편향이나 처음 본 값에 끌리는 기준점 효과를 걸러 낼 수 있다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#e0-4",
+   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#read-a",
    "url_end": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#dAtest"
   },
   {
@@ -255,7 +255,7 @@
    "note": "econ",
    "order": 7,
    "page": "dBtest",
-   "first_page": "e1-4",
+   "first_page": "read-b",
    "title": "심화 B. 기업과 투자자의 돈",
    "q": "기업은 돈을 어디서 구하고, 투자자는 무엇을 보고 돈을 넣으며, 금리·환율·빚은 그 값을 어떻게 흔들까?",
    "summary": [
@@ -278,7 +278,7 @@
      "a": "빚은 가격 따라 줄지 않으므로 자산 가격이 조금만 내려도 자기 몫은 더 큰 비율로 준다. 담보 가치가 떨어져 추가 담보를 못 넣으면 자산을 강제로 팔게 되고, 그 매물이 가격을 다시 낮춰 다른 차입자의 강제 매도를 부른다. 탐욕이 차입과 매수를, 공포가 동시 매도를 키운다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#e1-4",
+   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#read-b",
    "url_end": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#dBtest"
   },
   {
@@ -286,7 +286,7 @@
    "note": "econ",
    "order": 8,
    "page": "dCtest",
-   "first_page": "e3-4",
+   "first_page": "read-c",
    "title": "심화 C. 투자 기초",
    "q": "가격과 가치는 왜 다르고, 시간과 위험은 미래 돈의 오늘 값을 어떻게 바꿀까?",
    "summary": [
@@ -309,7 +309,7 @@
      "a": "투자자는 위험이 클수록 더 높은 수익을 요구하므로 할인율이 오른다. 같은 미래 현금을 더 큰 값으로 나누니 오늘 가치가 작아진다(설명용: 10년간 해마다 8억 원, 8% → 12%에서 약 53.7억 → 45.2억 원). 기업가치는 기대와 확신을 함께 반영한다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#e3-4",
+   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#read-c",
    "url_end": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#dCtest"
   },
   {
@@ -317,7 +317,7 @@
    "note": "econ",
    "order": 9,
    "page": "dDtest",
-   "first_page": "e5-1",
+   "first_page": "read-d",
    "title": "심화 D. 재무제표",
    "q": "세 재무제표는 각각 무엇을 보여 주며, 이익이 났는데 현금이 줄 수 있는 이유는 무엇일까?",
    "summary": [
@@ -340,7 +340,7 @@
      "a": "자산에는 바로 쓸 수 없는 설비·재고·외상이 섞여 있고, 자본은 현금이 아니라 자금의 출처다. 지급 능력은 당장 쓸 수 있는 현금과 그 사이 들어올 입금을 만기 부채·지급 예정액과 시점별로 비교해야 알 수 있다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#e5-1",
+   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#read-d",
    "url_end": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#dDtest"
   },
   {
@@ -348,7 +348,7 @@
    "note": "econ",
    "order": 10,
    "page": "dEtest",
-   "first_page": "e5-5",
+   "first_page": "read-e",
    "title": "심화 E. 기업 가치",
    "q": "기업의 가치를 미래 현금과 비슷한 회사의 가격으로 어떻게 매기고, 투자를 받으면 내 몫은 어떻게 바뀔까?",
    "summary": [
@@ -371,7 +371,7 @@
      "a": "신주와 옵션 풀이 생기면 창업자 몫은 비율을 곱하는 방식으로 줄어든다. 하지만 투자금이 들어와 포스트머니가 커지고 그 돈으로 회사가 더 크게 자라면, 줄어든 비율에 곱하는 회사 값이 커져 지분 평가액은 늘어날 수 있다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#e5-5",
+   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#read-e",
    "url_end": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#dEtest"
   },
   {
@@ -379,7 +379,7 @@
    "note": "econ",
    "order": 11,
    "page": "dFtest",
-   "first_page": "e6-1",
+   "first_page": "read-f",
    "title": "심화 F. 스타트업의 돈",
    "q": "회사를 팔거나 상장할 때, 발표된 금액에서 내 통장에 실제로 들어오는 돈까지 무엇이 어떤 순서로 바뀔까?",
    "summary": [
@@ -401,7 +401,7 @@
      "a": "매각가에서 회사 부채와 거래 비용을 빼 주주 배분액을 구하고, 우선권을 가진 투자자 몫을 먼저 뺀 뒤 남은 돈을 지분 비율로 나눈다. 창업자 몫(양도가액)에서 취득가액 등을 빼 과세표준을 구하고 구간별 세율로 세금을 계산해 뺀다. 조건부 대금이 있으면 받는 시점도 따로 적는다."
     }
    ],
-   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#e6-1",
+   "url_first": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#read-f",
    "url_end": "https://claude.ai/artifact/2FdfAX8FXhrxUJBnrspQ7h#dFtest"
   }
  ]
